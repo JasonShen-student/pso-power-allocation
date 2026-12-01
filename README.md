@@ -27,4 +27,4 @@ Under these high-SNR assumptions, equal allocation is already near the analytica
 
 - PSO_power_allocation_revised.m: revised PSO implementation and seeded runs.
 - verify_matlab_results.m: analytical reference and result export.
-- results/30_runs.csv: archived 30-run output (to be added).
+- [30_runs.csv](30_runs.csv): archived 30-run output with column names.
